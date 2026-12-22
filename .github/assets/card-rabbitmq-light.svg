@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 214" width="416" height="214" role="img" aria-labelledby="t">
+<title id="t">RabbitMQ: A topic exchange, end to end</title>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-weight:700}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-weight:600}
+.ink{fill:#16202B}.mute{fill:#56626D}.teal{fill:#0B6E75}.red{fill:#C2412D}.on{fill:#16202B}
+.d{fill:#F5B301;stroke:#16202B;stroke-width:4}
+.box{fill:#EDF1F3;stroke:#16202B;stroke-width:6}
+.ln{fill:none;stroke:#0B6E75;stroke-width:10}.lk{fill:none;stroke:#16202B;stroke-width:6}.gh{fill:none;stroke:#C3CCD3;stroke-width:4}
+.mid{text-anchor:middle}.end{text-anchor:end}
+</style>
+<rect width="400" height="8" fill="#C2412D"/>
+<path class="ln" style="stroke-width:6" d="M58 71H336"/><rect y="42" width="58" height="58" fill="#16202B"/><path class="box" style="stroke-width:4" d="M142 33l38 38-38 38-38-38z"/><path d="M216 44h96v54h-96z" fill="#EDF1F3"/><path class="lk" style="stroke-width:4" d="M216 44h96M216 98h96"/><rect class="d" style="stroke-width:3" x="274" y="56" width="30" height="30"/><path class="gh" d="M226 56h30v30h-30z" style="stroke-width:3"/><path class="teal" d="M196 58v26l18-13zM322 58v26l18-13z"/><rect x="340" y="42" width="58" height="58" fill="#0B6E75"/>
+<text class="s ink" font-size="29" x="0" y="158">RabbitMQ</text><text class="s mute" style="font-weight:500" font-size="20" x="0" y="188">A topic exchange, end to end</text><path d="M362 148h30m-12-12l12 12-12 12" fill="none" stroke="#C2412D" stroke-width="5"/>
+</svg>

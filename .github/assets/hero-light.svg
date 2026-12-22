@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 372" width="1280" height="372" role="img" aria-labelledby="t">
+<title id="t">Saif, Java backend developer. REST requests pass through security into an API that feeds Kafka, RabbitMQ and batch jobs.</title>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-weight:700}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-weight:600}
+.ink{fill:#16202B}.mute{fill:#56626D}.teal{fill:#0B6E75}.red{fill:#C2412D}.on{fill:#16202B}
+.d{fill:#F5B301;stroke:#16202B;stroke-width:4}
+.box{fill:#EDF1F3;stroke:#16202B;stroke-width:6}
+.ln{fill:none;stroke:#0B6E75;stroke-width:10}.lk{fill:none;stroke:#16202B;stroke-width:6}.gh{fill:none;stroke:#C3CCD3;stroke-width:4}
+.mid{text-anchor:middle}.end{text-anchor:end}
+@media (prefers-reduced-motion:no-preference){
+.q1{animation:a 6s linear infinite}.q2{animation:b 6s linear infinite}.q3{animation:c 6s linear infinite}
+@keyframes a{0%{transform:translateX(-80px);opacity:0}6%{opacity:1}40%,100%{transform:translateX(198px);opacity:1}}
+@keyframes b{0%,40%{transform:translate(-137px,83px)}45%{transform:translate(-83px,83px)}60%{transform:translate(33px,-33px);opacity:1}68%,100%{transform:translate(65px,-33px);opacity:0}}
+@keyframes c{0%,54%{transform:translateX(-162px)}72%{transform:none;opacity:1}80%,100%{transform:translateX(40px);opacity:0}}
+}
+</style>
+<text class="s ink" font-size="190" x="-8" y="196" letter-spacing="-6">Saif</text><text class="s mute" font-size="50" x="0" y="290">Java backend</text><text class="s mute" font-size="50" x="0" y="348">developer</text>
+<rect x="664" y="82" width="216" height="216" fill="none" stroke="#C2412D" stroke-width="8" stroke-dasharray="26 16"/>
+<path class="ln" d="M480 190H712M832 190H1000M832 190L948 74H1000M832 190L948 306H1000"/><path class="teal" d="M690 168v44l34-22zM996 52v44l34-22zM996 168v44l34-22zM996 284v44l34-22z"/>
+<g><rect class="d q1" x="560" y="170" width="40" height="40"/><rect class="d q2" x="895" y="87" width="40" height="40"/><rect class="d q3" x="920" y="170" width="40" height="40"/></g>
+<rect x="724" y="136" width="108" height="108" fill="#16202B"/><text class="s mid" font-size="44" x="778" y="206" fill="#EDF1F3">API</text>
+<g class="s ink" font-size="48"><text x="1044" y="91">Kafka</text><text x="1044" y="207">RabbitMQ</text><text x="1044" y="323">Batch</text></g><text class="s mid red" font-size="42" x="772" y="356">Security</text><text class="s mute" font-size="42" x="480" y="150">REST</text>
+</svg>

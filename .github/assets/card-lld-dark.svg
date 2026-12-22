@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 808 226" width="808" height="226" role="img" aria-labelledby="t">
+<title id="t">low-level-design: twelve interview systems in plain Java, all runnable</title>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-weight:700}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-weight:600}
+.ink{fill:#E9EDF0}.mute{fill:#9AA7B2}.teal{fill:#3FB3B0}.red{fill:#F07A5B}.on{fill:#16202B}
+.d{fill:#FFC933;stroke:#FFC933;stroke-width:4}
+.box{fill:#1A232C;stroke:#E9EDF0;stroke-width:6}
+.ln{fill:none;stroke:#3FB3B0;stroke-width:10}.lk{fill:none;stroke:#E9EDF0;stroke-width:6}.gh{fill:none;stroke:#3A4753;stroke-width:4}
+.mid{text-anchor:middle}.end{text-anchor:end}
+</style>
+<rect width="792" height="10" fill="#3FB3B0"/>
+<rect class="box w" style="stroke-width:4;--i:0" x="578" y="34" width="44" height="44"/><rect class="box w" style="stroke-width:4;--i:1" x="634" y="34" width="44" height="44"/><rect class="box w" style="stroke-width:4;--i:2" x="690" y="34" width="44" height="44"/><rect class="box w" style="stroke-width:4;--i:3" x="746" y="34" width="44" height="44"/><rect class="box w" style="stroke-width:4;--i:4" x="578" y="90" width="44" height="44"/><rect class="box w" style="stroke-width:4;--i:5" x="634" y="90" width="44" height="44"/><rect class="box w" style="stroke-width:4;--i:6" x="690" y="90" width="44" height="44"/><rect class="box w" style="stroke-width:4;--i:7" x="746" y="90" width="44" height="44"/><rect class="box w" style="stroke-width:4;--i:8" x="578" y="146" width="44" height="44"/><rect class="box w" style="stroke-width:4;--i:9" x="634" y="146" width="44" height="44"/><rect class="box w" style="stroke-width:4;--i:10" x="690" y="146" width="44" height="44"/><rect class="d w" style="stroke-width:4;--i:11" x="746" y="146" width="44" height="44"/>
+<text class="s ink" font-size="54" x="0" y="82">low-level-design</text><g class="s mute" style="font-weight:500" font-size="32"><text x="0" y="136">Twelve interview systems</text><text x="0" y="178">in plain Java, all runnable</text></g><path d="M486 64h44m-18-18l18 18-18 18" fill="none" stroke="#3FB3B0" stroke-width="8"/>
+</svg>
